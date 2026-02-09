@@ -1,0 +1,216 @@
+/* App-specific styles */
+.app-container {
+  direction: rtl;
+  text-align: right;
+}
+
+/* Persian font loading optimization */
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;200;300;400;500;600;700;800;900&display=swap');
+  font-display: swap;
+}
+
+/* Telegram Web App specific adjustments */
+.tg-app {
+  background-color: var(--tg-theme-bg-color);
+  color: var(--tg-theme-text-color);
+}
+
+/* Custom scrollbar for Persian text */
+.persian-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #3b82f6 #1e293b;
+}
+
+.persian-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.persian-scrollbar::-webkit-scrollbar-track {
+  background: #1e293b;
+  border-radius: 3px;
+}
+
+.persian-scrollbar::-webkit-scrollbar-thumb {
+  background: #3b82f6;
+  border-radius: 3px;
+}
+
+.persian-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #60a5fa;
+}
+
+/* RTL specific adjustments */
+.rtl-container {
+  direction: rtl;
+  text-align: right;
+}
+
+.rtl-container .flex {
+  flex-direction: row-reverse;
+}
+
+.rtl-container .space-x-4 > * + * {
+  margin-right: 1rem;
+  margin-left: 0;
+}
+
+.rtl-container .space-x-2 > * + * {
+  margin-right: 0.5rem;
+  margin-left: 0;
+}
+
+/* Persian text input styling */
+.persian-input {
+  direction: rtl;
+  text-align: right;
+  font-family: 'Vazirmatn', Tahoma, Arial, sans-serif;
+}
+
+.persian-input::placeholder {
+  direction: rtl;
+  text-align: right;
+}
+
+/* Number input for phone numbers */
+.phone-input {
+  direction: ltr;
+  text-align: left;
+  font-family: 'Courier New', monospace;
+}
+
+/* Persian button text */
+.persian-button {
+  font-family: 'Vazirmatn', Tahoma, Arial, sans-serif;
+  direction: rtl;
+}
+
+/* Status indicators with Persian text */
+.status-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: 'Vazirmatn', Tahoma, Arial, sans-serif;
+}
+
+/* Loading states */
+.loading-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Glass morphism for cards */
+.glass-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+}
+
+/* Gradient backgrounds */
+.gradient-bg-primary {
+  background: linear-gradient(135deg, #1e40af 0%, #3b82f6 50%, #60a5fa 100%);
+}
+
+.gradient-bg-secondary {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+}
+
+/* Persian text utilities */
+.text-persian {
+  font-family: 'Vazirmatn', Tahoma, Arial, sans-serif;
+  direction: rtl;
+  text-align: right;
+}
+
+.text-persian-center {
+  font-family: 'Vazirmatn', Tahoma, Arial, sans-serif;
+  direction: rtl;
+  text-align: center;
+}
+
+/* Responsive adjustments for Persian text */
+@media (max-width: 640px) {
+  .text-persian {
+    font-size: 0.875rem;
+  }
+  
+  .text-persian-center {
+    font-size: 0.875rem;
+  }
+}
+
+/* Animation utilities */
+.fade-in-up {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Telegram Web App button styling */
+.tg-button {
+  background: var(--tg-theme-button-color);
+  color: var(--tg-theme-button-text-color);
+  border: none;
+  border-radius: 12px;
+  padding: 12px 24px;
+  font-family: 'Vazirmatn', Tahoma, Arial, sans-serif;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tg-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(59, 130, 246, 0.3);
+}
+
+.tg-button:active {
+  transform: translateY(0);
+}
+
+/* Persian number formatting */
+.persian-number {
+  font-family: 'Vazirmatn', Tahoma, Arial, sans-serif;
+  direction: rtl;
+  unicode-bidi: embed;
+}
+
+/* Custom focus states for Persian inputs */
+.persian-input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* Persian text selection */
+.persian-text::selection {
+  background: rgba(59, 130, 246, 0.3);
+  color: #ffffff;
+}
+
+/* Mobile-specific Persian adjustments */
+@media (max-width: 768px) {
+  .mobile-persian {
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+  
+  .mobile-persian-input {
+    font-size: 16px; /* Prevents zoom on iOS */
+  }
+}
+
+
+
+
+
